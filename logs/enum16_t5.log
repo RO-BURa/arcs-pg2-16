@@ -1,0 +1,24 @@
+q=16 t=5 N=92 degG=23 E=1 bad X-degrees: 12 13 14 15 28 29 30 31 44 45 46 47 60 61 62 63 76 77 78 79
+S^{t-1} nonzero X-degrees: 4 64
+E=1 total 0 allowed 0
+q=16 t=5 N=92 degG=23 E=2 bad X-degrees: 12 13 14 15 28 29 30 31 44 45 46 47 60 61 62 63 76 77 78 79
+S^{t-1} nonzero X-degrees: 4 64
+E=2 total 1665456 allowed 4368
+q=16 t=5 N=92 degG=23 E=3 bad X-degrees: 12 13 14 15 28 29 30 31 44 45 46 47 60 61 62 63 76 77 78 79
+S^{t-1} nonzero X-degrees: 4 64
+E=3 total 257837352 allowed 3620
+q=16 t=5 N=92 degG=23 E=4 bad X-degrees: 12 13 14 15 28 29 30 31 44 45 46 47 60 61 62 63 76 77 78 79
+S^{t-1} nonzero X-degrees: 4 64
+E=4 total 769757280 allowed 8096
+q=16 t=5 N=92 degG=23 E=5 bad X-degrees: 12 13 14 15 28 29 30 31 44 45 46 47 60 61 62 63 76 77 78 79
+S^{t-1} nonzero X-degrees: 4 64
+E=5 total 765527680 allowed 2776
+q=16 t=5 N=92 degG=23 E=6 bad X-degrees: 12 13 14 15 28 29 30 31 44 45 46 47 60 61 62 63 76 77 78 79
+S^{t-1} nonzero X-degrees: 4 64
+E=6 total 513520480 allowed 1056
+q=16 t=5 N=92 degG=23 E=7 bad X-degrees: 12 13 14 15 28 29 30 31 44 45 46 47 60 61 62 63 76 77 78 79
+S^{t-1} nonzero X-degrees: 4 64
+E=7 total 292695291 allowed 69
+q=16 t=5 N=92 degG=23 E=12 bad X-degrees: 12 13 14 15 28 29 30 31 44 45 46 47 60 61 62 63 76 77 78 79
+S^{t-1} nonzero X-degrees: 4 64
+E=12 total 7726160 allowed 0

@@ -1,0 +1,5 @@
+enumB t=5 N=92 E=12 total 7726160 allowed 0
+enumB t=8 N=143 E=9 total 77496744 allowed 0
+enumB t=5 N=92 E=6 total 513520480 allowed 1056
+enumB t=8 N=143 E=7 total 292695291 allowed 69
+enumB t=8 N=143 E=6 total 513520480 allowed 1056

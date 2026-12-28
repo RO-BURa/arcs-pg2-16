@@ -1,0 +1,5 @@
+Orbit-list control (every direction: AGL(1,16)-orbit of its true vector), normalisation on:
+seed 21 N 119 t 5 E 8 S0 34 externals 4
+ctln/s21.L solutions 1 images of planted set 1
+nodes per depth: 1 1 15 240 240 24 1 1 1 1 1 1 1 1 1 1 1 240
+Programs A and B were stopped on this control after more than 10 minutes (orbit lists of up to 240 vectors per direction); no result.

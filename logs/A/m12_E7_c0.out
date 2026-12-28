@@ -1,0 +1,8 @@
+NORM=full
+normalise dir 5: 69 -> 3
+normalise dir 6: 69 -> 9
+TYPES=24
+MOD2=0
+nodes per depth: 1 3 27 27 27 27 27 27 1313 28539 193487 31300 0 0 0 0 0 0
+solutions 0
+time 6 s

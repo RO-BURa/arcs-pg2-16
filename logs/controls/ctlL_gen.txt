@@ -1,0 +1,8 @@
+seed 10 N 169 t 8 E 7 S0 33 externals 2
+seed 3 N 116 t 5 E 9 S0 31 externals 3
+seed 4 N 118 t 5 E 9 S0 33 externals 3
+seed 5 N 121 t 5 E 9 S0 36 externals 3
+seed 6 N 119 t 5 E 10 S0 34 externals 2
+seed 7 N 121 t 5 E 8 S0 36 externals 4
+seed 8 N 167 t 8 E 8 S0 31 externals 1
+seed 9 N 169 t 8 E 8 S0 33 externals 1

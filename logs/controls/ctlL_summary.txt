@@ -1,0 +1,8 @@
+ctl/s3.L solutions 1 images of planted set 1
+ctl/s4.L solutions 1 images of planted set 1
+ctl/s5.L solutions 1 images of planted set 1
+ctl/s6.L solutions 1 images of planted set 1
+ctl/s7.L solutions 1 images of planted set 1
+ctl/s8.L solutions 1 images of planted set 1
+ctl/s9.L solutions 1 images of planted set 1
+ctl/s10.L solutions 1 images of planted set 1

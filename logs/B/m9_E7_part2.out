@@ -1,0 +1,7 @@
+NORM=full
+direction 16 reduced 69 -> 3
+direction 15 reduced 69 -> 9
+PART 2/3
+nodes per depth: 1 1 9 621 42780 2756688 85119435 662174025 455348595 253575 0 0 0 0 0 0 0 0
+solutions 0
+time 1674 s

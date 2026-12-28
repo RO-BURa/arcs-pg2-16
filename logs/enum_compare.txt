@@ -1,0 +1,11 @@
+pat_t5_N92_E6 e7fc610e7a7d6d3a B_t5_N92_E6 e7fc610e7a7d6d3a
+pat_t8_N143_E6 e7fc610e7a7d6d3a B_t8_N143_E6 e7fc610e7a7d6d3a
+pat_t5_N92_E7 44f0b15d4420309c B_t5_N92_E7 44f0b15d4420309c
+pat_t8_N143_E7 44f0b15d4420309c B_t8_N143_E7 44f0b15d4420309c
+E=2: t=5 and t=8 lists identical
+E=3: t=5 and t=8 lists identical
+E=4: t=5 and t=8 lists identical
+E=5: t=5 and t=8 lists identical
+E=6: t=5 and t=8 lists identical
+E=7: t=5 and t=8 lists identical
+B_t5_N92_E12 lines 0, B_t8_N143_E9 lines 0

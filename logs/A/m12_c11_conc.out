@@ -1,0 +1,7 @@
+NORM=hom
+normalise dir 4: 66 -> 6
+TYPES=24
+MOD2=0
+nodes per depth: 1 6 396 380 303 303 303 303 303 8407 47505 22050 0 0 0 0 0 0
+solutions 0
+time 2 s

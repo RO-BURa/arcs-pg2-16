@@ -1,0 +1,18 @@
+ext [0, 1, 2, 3, 4, 5] 6-sets per direction 48 span dim (with constant) 17
+dual hyperoval representatives 2058 surviving the mod 4 test 0
+ext [0, 1, 2, 3, 4, 6] 6-sets per direction 48 span dim (with constant) 17
+dual hyperoval representatives 2058 surviving the mod 4 test 0
+ext [0, 1, 2, 3, 4, 7] 6-sets per direction 48 span dim (with constant) 17
+dual hyperoval representatives 2058 surviving the mod 4 test 0
+ext [0, 1, 2, 3, 8, 10] 6-sets per direction 48 span dim (with constant) 17
+dual hyperoval representatives 2058 surviving the mod 4 test 0
+ext [0, 1, 2, 3, 8, 11] 6-sets per direction 48 span dim (with constant) 17
+dual hyperoval representatives 2058 surviving the mod 4 test 0
+ext [0, 1, 2, 3, 8, 13] 6-sets per direction 48 span dim (with constant) 17
+dual hyperoval representatives 2058 surviving the mod 4 test 0
+ext [0, 1, 2, 3, 8, 14] 6-sets per direction 48 span dim (with constant) 17
+dual hyperoval representatives 2058 surviving the mod 4 test 0
+ext [0, 1, 2, 3, 8, 15] 6-sets per direction 48 span dim (with constant) 17
+dual hyperoval representatives 2058 surviving the mod 4 test 0
+ext [0, 1, 2] 6-sets per direction 48 span dim (with constant) 17
+dual hyperoval representatives 2058 surviving the mod 4 test 0
